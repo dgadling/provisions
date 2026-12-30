@@ -23,6 +23,7 @@ Just a list of recipes and things that's open to pull requests and has a history
 - [Ginger Scones](recipes/gingerscones.md) are also great used in strawberry shortcake ( :milk_glass: :egg: :bread: )
 - [Glazed Carrots](recipes/carrots.md) in which carrots are converted to junk food ( :leaves: )
 - [Hot Toddy](recipes/hot-toddy.md) is warm & boozy exactly what you'd expect
+- [Infinite Boudin](recipes/infinite-boudin.md) is a big-batch Louisiana pork, liver & rice sausage, with per-lb scaling ratios ( :pig: :hot_pepper: :leaves: )
 - [Jalapeno Cornbread](recipes/jalapeno-cornbread.md) is **also** from a Marlboro cookbook ( :milk_glass: :hot_pepper: :bread: )
 - [Jambalaya](recipes/jambalaya.md) is an old family recipe brought online ( :pig: )
 - [Jiffy corn casserole](recipes/jiffy-corn-casserole.md) made from cans but is comforting for many ( :milk_glass: )
