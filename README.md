@@ -40,6 +40,7 @@ Just a list of recipes and things that's open to pull requests and has a history
 - [Sweet Potato Pie](recipes/sweet-potato-pie.md) comes out *excellent* with a marshmallow merengue topping ( :egg: :milk_glass: :bread: )
 - [Tandoori Chicken](recipes/tandoori-chicken.md) has a ton of ingredients, but is actually really simple ( :chicken: :milk_glass: )
 - [Tourtière](recipes/Tourtière.md)is a Canadian meat pie( :pig: :cow: :bread: :egg: :milk_glass: )
+- [White Beans](recipes/white-beans.md) go great with jambalaya, either on the side or on top ( :pig: :leaves: )
 - [Yorkshire Pudding](recipes/yorkies.md) this is apparently a work in progress because @standardtoaster doesn't know how git works :joy:
 
 ## Smoked deliciousness
