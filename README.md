@@ -29,6 +29,7 @@ Just a list of recipes and things that's open to pull requests and has a history
 - [Marshmallows](recipes/marshmallows.md) is a very straightforward recipe for gelatin containing marshmallows of whatever flavor you like!
 - [Pancakes](recipes/pancakes.md) is a less Swedish pancake recipe ( :milk_glass: :egg: :bread: )
 - [Peppermint Biscotti](recipes/peppermint-biscotti.md) is exactly what you'd expect ( :milk_glass: :egg: :bread: )
+- [Potato Salad](recipes/potato-salad.md) is stirred until still a little chunky ( :egg: :leaves: )
 - [Roasties](recipes/roasties.md) is one of the best potato forms
 - [Skillet Penne w/ Spinach & Sausage](recipes/skillet-penne.md) is a quick meal-in-a-pan ( :pig:/:chicken: :leaves: :bread: )
 - [Strawberry Mochi Cake](recipes/strawberry-mochi-cake.md) are chewy strawberry fun ( :bread: :milk_glass: :egg: )
