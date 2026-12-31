@@ -59,3 +59,4 @@ The critical thing to get right here is the amount of liquid in the pot when the
 
 Notes:
 * You will want a very dark brown on the pork and sausage.  It is ok, and even desirable, to have some meat sticking to the bottom of the pot.  Adding the onions should deglaze the bottom of the pot.
+* [White beans](white-beans.md) are the traditional side — serve them alongside, or on top.
